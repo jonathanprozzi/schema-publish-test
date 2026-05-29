@@ -1,0 +1,8 @@
+{
+	"@context": {
+		"TestThing": "https://example.invalid/schema/TestThing",
+		"name": "https://schema.org/name",
+		"sampleId": "https://example.invalid/schema/sampleId"
+	}
+}
+
